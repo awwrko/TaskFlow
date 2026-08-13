@@ -50,6 +50,8 @@ __tests__/                 firestore.rules
 5. Download each environment's Android `google-services.json` to `android/app/` and iOS `GoogleService-Info.plist` to `ios/`. Configure the correct files per build flavor/scheme; these files must never be committed.
 6. Deploy `firestore.rules` with `firebase deploy --only firestore:rules`.
 
+**7. In order to run the app, keep a virtual device open on Android Studio, open command prompt, traverse to TaskFlow folder, and run the command "npx react-native run-android".**
+
 The Firebase native modules initialize from platform Firebase configuration. No API key, password, service account, or Firebase config is hardcoded in the source.
 
 ## Platform configuration still required
